@@ -1,0 +1,19 @@
+[project]
+name = "wrapix"
+description = "Sandboxed environments for AI coding agents"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = ">=3.12"
+cryptography = ">=46.0.5,<47"
+coreutils = ">=9.5,<10"
+git = ">=2.53.0,<3"
+
+[tasks]
+wrapix-shell = { cmd = "PYTHONPATH=src python -m wrapix shell" }
+wrapix-run = { cmd = "PYTHONPATH=src python -m wrapix run --" }
+wrapix-dry = { cmd = "PYTHONPATH=src python -m wrapix dry-run" }
+
+[environments]
+test = []

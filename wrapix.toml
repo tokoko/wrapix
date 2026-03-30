@@ -1,0 +1,24 @@
+[sandbox]
+presets = ["dev"]
+
+[sandbox.fs]
+ro-bind = ["~/.config/git"]
+
+[plugins.oci]
+image = "debian:bookworm-slim"
+
+[plugins.pixi]
+
+[plugins.claude]
+# inject-context = true
+
+[plugins.github]
+app-id = 3219116
+installation-id = 119950634
+private-key = "~/.wrapix/github-app-key.pem"
+permissions = { contents = "write" }
+# repositories = ["my-repo"]
+
+[plugins.docker]
+# extra-allow-mounts = ["/data/test-fixtures"]
+# allow-exec = false
